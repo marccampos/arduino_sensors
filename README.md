@@ -91,7 +91,9 @@ En el siguiente video se observa el funcionamiento del sistema en tiempo real, e
 
 <div align="center">
 
-<!-- ARRASTRA TU VIDEO demo_monitoreo_ambiental.mp4 AQUÍ AL EDITAR EN LA WEB DE GITHUB Y BORRA ESTA LÍNEA -->
+
+https://github.com/user-attachments/assets/7d75e64b-07ce-4858-be30-ad5172255a7d
+
 
 </div>
 
